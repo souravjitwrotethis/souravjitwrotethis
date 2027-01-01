@@ -1,6 +1,8 @@
-### Souravjit Bal
+﻿### Souravjit Bal
 
-Control Systems Engineer at **Morphle Labs**, building embedded hardware, multi-layer PCBs, firmware, and automated test tooling for the RTM40 and RTM200 automated microtomes.
+Control Systems Engineer at **Morphle Labs**. I build the electronics that make machines move, sense and talk.
+
+Workshop: https://souravjitwrotethis.pages.dev/
 
 #### What I work on
 - **Hardware & PCB Design:** Multi-layer PCBs in KiCad (mostly six-layer) for RP2040 motion control, grippers, I/O, and sensing, plus machine-level electrical schematics.
@@ -15,5 +17,6 @@ Control Systems Engineer at **Morphle Labs**, building embedded hardware, multi-
 - **CAMAL TMVR Anchoring:** Concept, full CAD, and physical pitch.
 
 #### Links
+- [Workshop](https://souravjitwrotethis.pages.dev/)
 - [LinkedIn](https://www.linkedin.com/in/souravjit-bal-451110279/)
 - Email: `bal.jit.sourav.24@gmail.com`
